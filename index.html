@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trinitas Film Fest - Windows 98</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <svg style="display: none;">
+    <g id="icon-pc">
+      <defs>
+        <linearGradient id="crt-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#008080" />
+          <stop offset="100%" stop-color="#005050" />
+        </linearGradient>
+      </defs>
+      <rect x="6" y="4" width="36" height="28" rx="2" fill="#d4d0c8" stroke="#808080" stroke-width="1" />
+      <line x1="6" y1="4" x2="42" y2="4" stroke="#ffffff" stroke-width="1" />
+      <line x1="6" y1="4" x2="6" y2="32" stroke="#ffffff" stroke-width="1" />
+      <line x1="42" y1="4" x2="42" y2="32" stroke="#404040" stroke-width="1" />
+      <line x1="6" y1="32" x2="42" y2="32" stroke="#404040" stroke-width="1" />
+
+      <rect x="9" y="7" width="30" height="22" fill="#808080" />
+      <rect x="10" y="8" width="28" height="20" fill="url(#crt-grad)" />
+      <rect x="13" y="10" width="16" height="11" fill="#c0c0c0" stroke="#000000" stroke-width="0.5" />
+      <rect x="13" y="10" width="16" height="3" fill="#000080" />
+      <rect x="14" y="14" width="2" height="2" fill="#ffffff" />
+      <rect x="17" y="14" width="2" height="2" fill="#ffff00" />
+      <rect x="20" y="14" width="2" height="2" fill="#00ff00" />
+      <rect x="14" y="17" width="2" height="2" fill="#ff0000" />
+
+      <circle cx="34" cy="30" r="1" fill="#00ff00" />
+      <rect x="36" y="29.5" width="2" height="1" fill="#808080" />
+
+      <polygon points="21,32 27,32 29,35 19,35" fill="#a0a0a0" stroke="#404040" stroke-width="0.5" />
+
+      <rect x="4" y="35" width="40" height="10" fill="#d4d0c8" stroke="#808080" stroke-width="1" />
+      <line x1="4" y1="35" x2="44" y2="35" stroke="#ffffff" stroke-width="1" />
+      <line x1="4" y1="35" x2="4" y2="45" stroke="#ffffff" stroke-width="1" />
+      <line x1="44" y1="35" x2="44" y2="45" stroke="#404040" stroke-width="1" />
+      <line x1="4" y1="45" x2="44" y2="45" stroke="#404040" stroke-width="1" />
+
+      <rect x="8" y="38" width="14" height="2" fill="#404040" />
+      <rect x="20" y="41" width="1.5" height="1" fill="#00ff00" />
+      <rect x="8" y="41" width="3" height="1.5" fill="#808080" />
+
+      <rect x="25" y="37" width="15" height="3" fill="#808080" />
+      <rect x="26" y="38" width="10" height="1" fill="#404040" />
+      <circle cx="37.5" cy="38.5" r="0.6" fill="#00ff00" />
+
+      <rect x="7" y="42" width="2" height="2" fill="#000080" />
+    </g>
+
+    <g id="icon-winlogo">
+      <path d="M2,3 C5,2 7,4 10,3 C10,6 10,10 10,10 C7,11 5,9 2,10 Z" fill="#ff0000" />
+      <path d="M12,3 C15,2 17,4 20,3 C20,6 20,10 20,10 C17,11 15,9 12,10 Z" fill="#00aa00" />
+      <path d="M2,12 C5,11 7,13 10,12 C10,15 10,19 10,19 C7,20 5,18 2,19 Z" fill="#0000ff" />
+      <path d="M12,12 C15,11 17,13 20,12 C20,15 20,19 20,19 C17,20 15,18 12,19 Z" fill="#ffcc00" />
+      <rect x="1" y="2" width="1" height="1" fill="#000000" opacity="0.3" />
+      <rect x="21" y="4" width="1" height="1" fill="#000000" opacity="0.3" />
+    </g>
+
+    <g id="icon-error-stop">
+      <circle cx="18" cy="18" r="16" fill="#cc0000" stroke="#800000" stroke-width="1.5" />
+      <line x1="10" y1="10" x2="26" y2="26" stroke="#ffffff" stroke-width="4" stroke-linecap="square" />
+      <line x1="26" y1="10" x2="10" y2="26" stroke="#ffffff" stroke-width="4" stroke-linecap="square" />
+    </g>
+
+    <g id="icon-speaker">
+      <polygon points="1,5 4,5 8,1 8,13 4,9 1,9" fill="#000000" />
+      <path d="M10,4 C11.5,5.5 11.5,8.5 10,10" fill="none" stroke="#000000" stroke-width="1.2" />
+      <path d="M12,2 C14.5,4.5 14.5,9.5 12,12" fill="none" stroke="#000000" stroke-width="1.2" />
+    </g>
+
+    <g id="icon-question">
+      <circle cx="24" cy="24" r="20" fill="#000080" />
+      <circle cx="24" cy="24" r="19" fill="#1084d0" />
+      <circle cx="24" cy="24" r="16" fill="#0055aa" />
+      <path d="M12,16 A16,16 0 0,1 36,16 A16,16 0 0,0 12,16" fill="#ffffff" opacity="0.3" />
+      <path
+        d="M18,14 C18,10.5 20.5,8 24,8 C27.5,8 30,10.5 30,14 C30,17 28,19 25.5,21 C24.5,22 24,23 24,25 L24,27 L21.5,27 L21.5,24.5 C21.5,22.5 22.5,21 24,19.5 C26,18 27.5,16.5 27.5,14 C27.5,12 26,10.5 24,10.5 C22,10.5 20.5,12 20.5,14 Z"
+        fill="#ffffff" />
+      <rect x="22" y="30" width="4" height="4" fill="#ffffff" rx="0.5" />
+      <path d="M10,24 A14,14 0 0,1 38,24" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.4" />
+    </g>
+  </svg>
+
+  <div class="crt-overlay" id="crtOverlay"></div>
+
+  <main id="desktop">
+    <div id="desktop-surface"></div>
+
+    <div class="desktop-icon top-left-icon" id="icon-trinitas" tabindex="0" role="button"
+      aria-label="Open SMA Trinitas Website" data-target="win-trinitas">
+      <div class="icon-img-wrapper">
+        <img src="assets/help-book.png" alt="Trinitas Web" />
+      </div>
+      <span class="icon-title">Trinitas Web</span>
+    </div>
+
+    <section class="center-icons-cluster" id="centerCluster" aria-label="Desktop Workstation Icons">
+
+      <div class="desktop-icon" id="icon-about" tabindex="0" role="button" aria-label="Open About Window"
+        data-target="win-about">
+        <div class="icon-img-wrapper">
+          <img src="assets/computer.png" alt="About" />
+        </div>
+        <span class="icon-title">About</span>
+      </div>
+
+      <div class="desktop-icon" id="icon-trailer" tabindex="0" role="button" aria-label="Open TFF Cinema Window"
+        data-target="win-trailer">
+        <div class="icon-img-wrapper">
+          <img src="assets/tff-logo.png" alt="TFF Cinema" onerror="this.src='assets/computer.png'" />
+        </div>
+        <span class="icon-title">TFF Cinema</span>
+      </div>
+
+      <div class="desktop-icon" id="icon-schedule" tabindex="0" role="button" aria-label="Open Schedule Window"
+        data-target="win-schedule">
+        <div class="icon-img-wrapper">
+          <img src="assets/schedule.png" alt="Schedule" />
+        </div>
+        <span class="icon-title">Schedule</span>
+      </div>
+
+      <div class="desktop-icon" id="icon-whitebook" tabindex="0" role="button" aria-label="Open Whitebook Window"
+        data-target="win-whitebook">
+        <div class="icon-img-wrapper">
+          <img src="assets/computer.png" alt="Whitebook" />
+        </div>
+        <span class="icon-title">Whitebook</span>
+      </div>
+    </section>
+
+    <div class="win98-window" id="win-about" style="top: 80px; left: 100px; width: 560px; height: 420px;">
+      <div class="window-titlebar">
+        <div class="titlebar-left">
+          <img class="titlebar-icon" src="assets/computer.png" alt="" />
+          <span class="titlebar-text">System Properties - About</span>
+        </div>
+        <div class="titlebar-controls">
+          <button class="win-ctrl-btn btn-min" title="Minimize"></button>
+          <button class="win-ctrl-btn btn-max" title="Maximize"></button>
+          <button class="win-ctrl-btn btn-close" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="window-menubar">
+        <div class="menu-item"><span>F</span>ile</div>
+        <div class="menu-item"><span>E</span>dit</div>
+        <div class="menu-item"><span>V</span>iew</div>
+        <div class="menu-item"><span>H</span>elp</div>
+      </div>
+      <div class="window-body">
+        <div class="about-tabs">
+          <div class="about-tab active" data-tab="tab-general">General</div>
+          <div class="about-tab" data-tab="tab-specs">Hardware</div>
+          <div class="about-tab" data-tab="tab-features">Features</div>
+          <div class="about-tab" data-tab="tab-easter">Easter Eggs</div>
+        </div>
+
+        <div class="tab-content-box">
+          <div class="tab-pane active" id="tab-general">
+            <div class="system-hero">
+              <svg class="system-logo" viewBox="0 0 24 24">
+                <use href="#icon-winlogo" />
+              </svg>
+              <div>
+                <h3 style="font-size: 13px; color: var(--win-navy); margin-bottom: 2px;">Microsoft Windows 98</h3>
+                <p style="color: #404040; font-size: 11px;">Second Edition 4.10.2222 A</p>
+                <p style="color: #606060; font-size: 10px; margin-top: 4px;">Copyright © 1981-1998 Microsoft Corp.</p>
+              </div>
+            </div>
+
+            <div class="system-details-grid">
+              <span class="label">System:</span>
+              <span>Windows 98 Workstation OS</span>
+
+              <span class="label">Registered to:</span>
+              <span>SMA Trinitas Bandung<br>Portal 98 License: 445F6-OEM-0024</span>
+
+              <span class="label">Computer:</span>
+              <span>Genuine Intel(R)<br>Pentium(R) II Processor 450MHz<br>128.0 MB RAM (98% Free)</span>
+            </div>
+
+            <div class="spec-meter-container">
+              <div style="font-weight: bold; font-size: 10px;">System Resource Allocation:</div>
+              <div class="spec-meter-bar">
+                <div class="spec-meter-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-specs">
+            <h4 style="color: var(--win-navy); margin-bottom: 8px;">Hardware Device Manager</h4>
+            <div class="win98-inset"
+              style="padding: 6px; height: 160px; overflow-y: auto; font-family: var(--win-mono-font); font-size: 11px;">
+              <div>[+] Computer (Standard PC)</div>
+              <div>&nbsp;&nbsp;[+] Display adapters: 3Dfx Voodoo 3 3000 AGP 16MB</div>
+              <div>&nbsp;&nbsp;[+] Floppy disk controllers: Standard Floppy Disk</div>
+              <div>&nbsp;&nbsp;[+] Hard disk controllers: Intel 82371AB/EB PCI Bus</div>
+              <div>&nbsp;&nbsp;[+] Sound, video and game controllers: Sound Blaster Live! AWE64</div>
+              <div>&nbsp;&nbsp;[+] Network adapters: Realtek RTL8139 Fast Ethernet 10/100</div>
+              <div>&nbsp;&nbsp;[+] Ports (COM & LPT): Communications Port (COM1)</div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-features">
+            <h4 style="color: var(--win-navy); margin-bottom: 6px;">Hymne Trinitas</h4>
+            <ul style="margin-left: 18px; line-height: 1.6; font-size: 11px;">
+              <li><strong>Trinitas mulia</strong> pengasih yang abadi</li>
+              <li><strong>Trimalah</strong> pujian bagimu</li>
+              <li><strong>Satulah dikau</strong> kekal didalam kasih</li>
+              <li><strong>Di sembah</strong> seluruh semesta</li>
+              <li><strong>Agunglah karyamu</strong> abadi kasihmu</li>
+              <li><strong>Kami berlindung</strong> dalam naungan mu</li>
+            </ul>
+          </div>
+
+          <div class="tab-pane" id="tab-easter">
+            <h4 style="color: var(--win-navy); margin-bottom: 8px;">Secret System Utility Soundboard</h4>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <button class="win98-button" id="btn-sound-startup">▶ Play Windows 98 Startup Chord</button>
+              <button class="win98-button" id="btn-sound-error">▶ Play Windows 98 Critical Stop Chord</button>
+              <button class="win98-button" id="btn-sound-ding">▶ Play Standard Beep / Ding</button>
+              <button class="win98-button" id="btn-trigger-cascade">⚠ Spawn Cascading Error Windows</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="window-statusbar">
+        <div class="status-panel">System Status: Operational</div>
+        <div class="status-panel fixed-md">RAM: 128 MB</div>
+        <div class="status-panel fixed-sm">100%</div>
+      </div>
+    </div>
+
+    <div class="win98-window tff-cinema-window" id="win-trailer"
+      style="top: 40px; left: 60px; width: 880px; height: 600px;">
+      <div class="window-titlebar">
+        <div class="titlebar-left">
+          <img class="titlebar-icon" src="assets/tff-logo.png" alt="TFF" onerror="this.src='assets/computer.png'" />
+          <span class="titlebar-text">TFF Cinema 98 - Trinitas Film Festival Movie Navigator</span>
+        </div>
+        <div class="titlebar-controls">
+          <button class="win-ctrl-btn btn-min" title="Minimize"></button>
+          <button class="win-ctrl-btn btn-max" title="Maximize"></button>
+          <button class="win-ctrl-btn btn-close" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="window-menubar">
+        <div class="menu-item"><span>F</span>ile</div>
+        <div class="menu-item"><span>B</span>rowse</div>
+        <div class="menu-item"><span>G</span>enres</div>
+        <div class="menu-item"><span>Q</span>ueue</div>
+        <div class="menu-item"><span>V</span>iew</div>
+        <div class="menu-item"><span>H</span>elp</div>
+      </div>
+
+      <div class="window-body tff-cinema-body">
+        <!-- Browse / Catalog View -->
+        <div class="tff-catalog-view" id="tffCatalogView">
+          <!-- Top App Header: Logo, Branding, Search Bar, and Stream Status -->
+          <header class="tff-cinema-header win98-outset">
+            <div class="tff-brand-group">
+              <img src="assets/tff-logo.png" alt="TFF Logo" class="tff-header-logo"
+                onerror="this.style.display='none'" />
+              <div class="tff-brand-titles">
+                <div class="tff-brand-main">TFF-FLIX <span>'98</span></div>
+                <div class="tff-brand-sub">TRINITAS FILM FESTIVAL // MOVIE BROWSER</div>
+              </div>
+            </div>
+
+            <div class="tff-header-search-wrap">
+              <div class="tff-search-box win98-inset">
+                <span class="tff-search-icon">🔍</span>
+                <input type="text" id="tffSearchInput" class="tff-search-input"
+                  placeholder="Search films, genres, directors..." autocomplete="off" />
+                <button class="tff-search-clear" id="tffSearchClear" title="Clear Search">✕</button>
+              </div>
+            </div>
+
+            <div class="tff-stream-badge win98-inset" title="Direct 56k Dial-Up Streaming Active">
+              <span class="tff-stream-indicator"></span>
+              <span class="tff-stream-text">56k Stream: <strong>ONLINE</strong></span>
+            </div>
+          </header>
+
+          <!-- Category / Genre Pills Filter Bar -->
+          <nav class="tff-category-nav">
+            <div class="tff-category-scroll" id="tffCategoryPills">
+              <button class="win98-button tff-pill-btn active" data-genre="all">🎬 All Movies (<span
+                  id="countAll">12</span>)</button>
+              <button class="win98-button tff-pill-btn" data-genre="premiere">🏆 Premieres</button>
+              <button class="win98-button tff-pill-btn" data-genre="student">🎓 Student Shorts</button>
+              <button class="win98-button tff-pill-btn" data-genre="scifi">📼 Retro Sci-Fi</button>
+              <button class="win98-button tff-pill-btn" data-genre="documentary">📽️ Documentary</button>
+              <button class="win98-button tff-pill-btn" data-genre="animation">🎨 Animation</button>
+              <button class="win98-button tff-pill-btn" data-genre="drama">🎭 Drama</button>
+            </div>
+          </nav>
+
+          <!-- Scrollable Main Content: Hero Banner + Movies Grid -->
+          <div class="tff-cinema-content" id="tffCinemaContent">
+
+            <!-- Hero Selected Movie Spotlight (Landscape Banner) -->
+            <section class="tff-hero-banner win98-outset" id="tffHeroSection">
+              <div class="tff-hero-media" id="tffHeroMedia">
+                <!-- Landscape Visual Banner -->
+                <div class="tff-hero-backdrop" id="tffHeroBackdrop">
+                  <div class="tff-hero-scanlines"></div>
+                  <div class="tff-hero-glow"></div>
+                  <div class="tff-hero-badge-float" id="tffHeroFloatBadge">OFFICIAL PREMIERE</div>
+                  <div class="tff-hero-overlay-center">
+                    <div class="tff-hero-art-icon" id="tffHeroArtIcon">🎬</div>
+                    <div class="tff-hero-art-title" id="tffHeroArtTitle">NEON METROPOLIS: 1998</div>
+                  </div>
+                  <div class="tff-hero-overlay-bottom">
+                    <div class="tff-hero-runtime-badge win98-inset" id="tffHeroRuntime">1h 45m • 1998</div>
+                    <div class="tff-hero-res-badge win98-inset">Hi-Fi Stereo • 35mm Scan</div>
+                  </div>
+                </div>
+
+                <!-- Interactive Media Player Screen (Toggled when Play Trailer is clicked) -->
+                <div class="tff-hero-player-wrap" id="tffHeroPlayerWrap" style="display: none;">
+                  <div class="tff-screen-container">
+                    <canvas id="media-canvas" width="720" height="260"></canvas>
+                    <div class="screen-hud" id="screenHud">ACTIVE MOVIE 98 // STEREO 44.1kHz</div>
+                    <button class="win98-button tff-player-close-btn" id="btnClosePlayer"
+                      title="Return to Overview Banner">✕ Close Player</button>
+                  </div>
+
+                  <div class="player-controls-panel">
+                    <div class="player-seek-row">
+                      <span class="time-display" id="playerTime">00:00 / 01:45</span>
+                      <input type="range" class="seek-slider" id="playerSeek" min="0" max="105" value="0">
+                      <select class="track-selector-select" id="trailerSelect">
+                        <option value="trailer1">Official Movie Trailer (MPEG-1)</option>
+                        <option value="trailer2">Behind the Scenes & Reel</option>
+                        <option value="trailer3">Director's Audio Commentary</option>
+                      </select>
+                    </div>
+
+                    <div class="player-btn-row">
+                      <div class="playback-buttons">
+                        <button class="win98-button media-btn" id="btn-player-play" title="Play">▶</button>
+                        <button class="win98-button media-btn" id="btn-player-pause" title="Pause">❚❚</button>
+                        <button class="win98-button media-btn" id="btn-player-stop" title="Stop">◼</button>
+                      </div>
+                      <div style="display: flex; align-items: center; gap: 6px;">
+                        <span style="font-size: 10px;">Vol:</span>
+                        <input type="range" min="0" max="100" value="80" style="width: 60px;" id="playerVol">
+                        <button class="win98-button" id="btn-vis-mode" style="font-size: 10px; padding: 2px 6px;">Mode:
+                          3D Grid</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hero Synopsis & Details Information -->
+              <div class="tff-hero-details">
+                <div class="tff-hero-header-row">
+                  <div class="tff-hero-title-group">
+                    <div class="tff-hero-tags" id="tffHeroTags">
+                      <span class="tff-tag-pill tff-tag-genre" id="tffHeroGenreTag">Cyberpunk / Sci-Fi</span>
+                      <span class="tff-tag-pill tff-tag-rating" id="tffHeroRatingTag">⭐ 4.9 / 5.0</span>
+                      <span class="tff-tag-pill tff-tag-award" id="tffHeroAwardTag">🏆 Winner: Best
+                        Cinematography</span>
+                    </div>
+                    <h2 class="tff-hero-title" id="tffHeroTitle">NEON METROPOLIS: 1998</h2>
+                  </div>
+
+                  <div class="tff-hero-actions">
+                    <button class="win98-button primary tff-btn-play-hero" id="btnPlayTrailerHero">
+                      <span class="btn-play-icon">▶</span> Play Trailer
+                    </button>
+                    <button class="win98-button tff-btn-secondary" id="btnOpenDetailsHero"
+                      title="Open Full Netflix Movie Page">
+                      🔍 Open Movie Page
+                    </button>
+                    <button class="win98-button tff-btn-secondary" id="btnQueueMovie">
+                      <span id="queueIcon">➕</span> <span id="queueText">Add to Watchlist</span>
+                    </button>
+                    <button class="win98-button tff-btn-secondary" id="btnScheduleMovie">
+                      📅 Schedule
+                    </button>
+                  </div>
+                </div>
+
+                <div class="tff-hero-synopsis-box win98-inset">
+                  <p class="tff-hero-synopsis" id="tffHeroSynopsis">
+                    In a rain-soaked retro future, a renegade data hacker discovers a rogue artificial intelligence
+                    transmitting lost broadcast tapes across the city's neon grid.
+                  </p>
+                </div>
+
+                <div class="tff-hero-meta-grid">
+                  <div class="tff-meta-col">
+                    <span class="tff-meta-label">Director:</span>
+                    <span class="tff-meta-val" id="tffHeroDirector">Aris Thorne</span>
+                  </div>
+                  <div class="tff-meta-col">
+                    <span class="tff-meta-label">Starring:</span>
+                    <span class="tff-meta-val" id="tffHeroCast">Kaelen Voss, Maya Lin, David Rex</span>
+                  </div>
+                  <div class="tff-meta-col">
+                    <span class="tff-meta-label">Screening Hall:</span>
+                    <span class="tff-meta-val" id="tffHeroScreening">Auditorium Hall A • Aug 20, 16:30</span>
+                  </div>
+                  <div class="tff-meta-col">
+                    <span class="tff-meta-label">Format / Audio:</span>
+                    <span class="tff-meta-val" id="tffHeroFormat">35mm Optical • Dolby Stereo</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Movies Catalog Grid Section -->
+            <section class="tff-catalog-section">
+              <div class="tff-section-header">
+                <div class="tff-section-title-wrap">
+                  <h3 class="tff-section-title" id="tffSectionTitle">Featured Trinitas Film Catalog</h3>
+                  <span class="tff-catalog-count win98-inset" id="tffCatalogCount">Showing 12 titles</span>
+                </div>
+
+                <div class="tff-filter-controls">
+                  <label for="tffSortSelect" style="font-size: 11px; font-weight: bold;">Sort By:</label>
+                  <select class="win98-inset tff-sort-select" id="tffSortSelect">
+                    <option value="featured">Featured / Curated</option>
+                    <option value="rating-desc">Rating: Highest First</option>
+                    <option value="year-desc">Year: Newest First</option>
+                    <option value="title-asc">Title: A to Z</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Movie Cards Grid Container -->
+              <div class="tff-movie-grid" id="tffMovieGrid">
+                <!-- Dynamically populated via JS with rich fallback poster cards -->
+              </div>
+
+              <!-- Empty Search State -->
+              <div class="tff-empty-state win98-outset" id="tffEmptyState" style="display: none;">
+                <div class="tff-empty-icon">📼</div>
+                <div class="tff-empty-title">No Movies Found</div>
+                <div class="tff-empty-sub">No films matched your search query. Try searching another title, director, or
+                  reset filters.</div>
+                <button class="win98-button primary" id="btnResetSearch" style="margin-top: 8px;">Reset Search
+                  Filters</button>
+              </div>
+            </section>
+
+          </div>
+        </div>
+
+        <!-- Dedicated Netflix-Style Movie Detail View (Full Page Title Experience) -->
+        <div class="tff-detail-view" id="tffDetailView" style="display: none;">
+          <!-- Detail View Top Navigation & Breadcrumbs -->
+          <div class="tff-detail-nav-bar win98-outset">
+            <div class="tff-detail-nav-left">
+              <button class="win98-button primary tff-back-btn" id="btnBackToBrowse">
+                ⬅ Back to Browse
+              </button>
+              <div class="tff-breadcrumb-trail">
+                <span>TFF-FLIX '98</span> &gt;
+                <span id="detailBreadcrumbGenre">Sci-Fi</span> &gt;
+                <strong id="detailBreadcrumbTitle">Neon Metropolis: 1998</strong>
+              </div>
+            </div>
+            <div class="tff-detail-nav-right">
+              <span class="tff-match-pill win98-inset" id="detailMatchRate">98% Match</span>
+              <span class="tff-detail-dialup-badge win98-inset">📼 Stream: Direct VCR</span>
+            </div>
+          </div>
+
+          <!-- Scrollable Netflix Title Content -->
+          <div class="tff-detail-scroll" id="tffDetailScroll">
+
+            <!-- 1. Top Landscape Visual Artwork Banner -->
+            <section class="tff-detail-hero win98-outset" id="detailHeroSection">
+              <div class="tff-detail-hero-backdrop" id="detailHeroBackdrop">
+                <div class="tff-detail-hero-scanlines"></div>
+                <div class="tff-detail-hero-glow"></div>
+
+                <div class="tff-detail-hero-top-badges">
+                  <span class="tff-hero-badge-float" id="detailHeroBadge">OFFICIAL PREMIERE</span>
+                  <span class="tff-detail-award-badge" id="detailAwardBadge">🏆 Winner: Best Cinematography</span>
+                </div>
+
+                <div class="tff-detail-hero-graphic-center">
+                  <div class="tff-detail-hero-icon" id="detailHeroIcon">🏙️</div>
+                  <div class="tff-detail-hero-art-sub" id="detailHeroArtSub">TRINITAS CINEMA ARCHIVE // 35MM SCAN</div>
+                </div>
+
+                <div class="tff-detail-hero-bottom-info">
+                  <span class="tff-hero-banner-label win98-inset" id="detailBannerFormat">Ultra-Stereo 44.1kHz • Full
+                    Resolution</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- 2. Title, Tagline, Metadata & Primary Action Controls (Below Banner, On Top of Storyline) -->
+            <section class="tff-detail-title-card win98-outset">
+              <div class="tff-detail-title-header">
+                <div class="tff-detail-title-wrap">
+                  <h1 class="tff-detail-title-main" id="detailHeroTitle">NEON METROPOLIS: 1998</h1>
+                  <p class="tff-detail-tagline-main" id="detailHeroTagline">"In 1998, the forgotten frequency began
+                    transmitting."</p>
+                </div>
+
+                <div class="tff-detail-meta-pills-row">
+                  <span class="tff-pill-meta win98-inset" id="detailMatchScore">98% Match</span>
+                  <span class="tff-pill-meta win98-inset" id="detailYear">1998</span>
+                  <span class="tff-pill-meta win98-inset" id="detailAgeRating">PG-13</span>
+                  <span class="tff-pill-meta win98-inset" id="detailRuntime">1h 45m</span>
+                  <span class="tff-pill-meta win98-inset" id="detailQualityBadge">HD 35mm Scan</span>
+                  <span class="tff-pill-meta win98-inset" id="detailAudioBadge">Dolby Stereo</span>
+                </div>
+              </div>
+
+              <!-- Action Buttons Row -->
+              <div class="tff-detail-actions-row">
+                <button class="win98-button primary tff-btn-play-large" id="btnDetailPlay">
+                  <span class="btn-play-icon">▶</span> Play Main Trailer
+                </button>
+                <button class="win98-button tff-btn-large" id="btnDetailQueue">
+                  <span id="detailQueueIcon">➕</span> <span id="detailQueueText">Add to My List</span>
+                </button>
+                <button class="win98-button tff-btn-large" id="btnDetailRate">
+                  ⭐ <span id="detailRateText">Rate: 4.9 / 5.0</span>
+                </button>
+                <button class="win98-button tff-btn-large" id="btnDetailSchedule">
+                  📅 Screening Hall Times
+                </button>
+              </div>
+            </section>
+
+            <!-- 3. Storyline & Deep Production Overview -->
+            <section class="tff-detail-info-section win98-outset">
+              <div class="tff-detail-grid-2col">
+                <div class="tff-detail-synopsis-col">
+                  <h3 class="tff-detail-section-heading">📖 Storyline & Overview</h3>
+                  <p class="tff-detail-synopsis-text" id="detailSynopsisText">
+                    In a rain-soaked retro future, a renegade data hacker discovers a rogue artificial intelligence
+                    transmitting lost broadcast tapes across the city's neon grid.
+                  </p>
+
+                  <div class="tff-detail-tags-wrap" id="detailTagsWrap">
+                    <!-- Dynamic tag pills -->
+                  </div>
+                </div>
+
+                <div class="tff-detail-meta-col-box win98-inset">
+                  <div class="tff-detail-meta-row">
+                    <span class="meta-k">Director:</span>
+                    <span class="meta-v" id="detailDirector">Aris Thorne</span>
+                  </div>
+                  <div class="tff-detail-meta-row">
+                    <span class="meta-k">Screenplay:</span>
+                    <span class="meta-v" id="detailWriters">Aris Thorne, Marcus Sterling</span>
+                  </div>
+                  <div class="tff-detail-meta-row">
+                    <span class="meta-k">Starring:</span>
+                    <span class="meta-v" id="detailCast">Kaelen Voss, Maya Lin, David Rex</span>
+                  </div>
+                  <div class="tff-detail-meta-row">
+                    <span class="meta-k">Genres:</span>
+                    <span class="meta-v" id="detailGenres">Cyberpunk, Sci-Fi, Mystery</span>
+                  </div>
+                  <div class="tff-detail-meta-row">
+                    <span class="meta-k">Screening Hall:</span>
+                    <span class="meta-v" id="detailScreening">Auditorium Hall A • Aug 20, 16:30</span>
+                  </div>
+                  <div class="tff-detail-meta-row">
+                    <span class="meta-k">Audio & Video:</span>
+                    <span class="meta-v" id="detailFormat">35mm Optical • Dolby Stereo</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 4. Trailers & Bonus Material Spotlight (The Main Spotlight Section!) -->
+            <section class="tff-extras-spotlight-section win98-outset">
+              <div class="tff-section-header-spotlight">
+                <div class="tff-spotlight-title-group">
+                  <h3 class="tff-detail-section-heading" style="margin-bottom: 2px;">🎬 Trailers & Bonus Material
+                    Spotlight</h3>
+                  <span class="tff-spotlight-sub">Official Festival Trailers, Exclusive Featurettes & Audio
+                    Tracks</span>
+                </div>
+                <div class="tff-spotlight-counter win98-inset" id="detailTrailersCount">3 Videos Available</div>
+              </div>
+
+              <!-- Large Visual Spotlight Trailer Cards Grid -->
+              <div class="tff-spotlight-trailers-grid" id="detailExtrasGrid">
+                <!-- Dynamically generated spotlight trailer items -->
+              </div>
+            </section>
+
+            <!-- 5. More Like This Recommendations Section -->
+            <section class="tff-recom-section win98-outset">
+              <div class="tff-section-header-simple">
+                <h3 class="tff-detail-section-heading">📽️ More Like This (Similar Films)</h3>
+                <span class="tff-catalog-count win98-inset">Recommended based on genre and festival tags</span>
+              </div>
+              <div class="tff-more-like-this-grid" id="detailMoreLikeThis">
+                <!-- Dynamically generated recommendation poster cards -->
+              </div>
+            </section>
+
+            <!-- 6. About Trinitas Film Fest Production Note -->
+            <footer class="tff-detail-footer win98-inset">
+              <div class="tff-footer-brand">
+                <img src="assets/tff-logo.png" alt="TFF" style="width: 22px; height: 22px; object-fit: contain;" />
+                <strong>Trinitas Film Fest '98 // Official Archival Release</strong>
+              </div>
+              <div>Direct-to-CRT Streaming Protocol • All rights reserved SMA Trinitas.</div>
+            </footer>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="window-statusbar">
+        <div class="status-panel" id="tffStatusSelected">Selected: Neon Metropolis: 1998</div>
+        <div class="status-panel fixed-md" id="tffStatusCount">12 Titles Online</div>
+        <div class="status-panel fixed-sm" id="playerStatus">56k VCR Stream</div>
+      </div>
+    </div>
+
+    <div class="win98-window" id="win-schedule" style="top: 80px; left: 140px; width: 780px; height: 500px;">
+      <div class="window-titlebar">
+        <div class="titlebar-left">
+          <img class="titlebar-icon" src="assets/schedule.png" alt="Schedule" />
+          <span class="titlebar-text">Outlook 98 - Festival Screening Timetable (Read-Only)</span>
+        </div>
+        <div class="titlebar-controls">
+          <button class="win-ctrl-btn btn-min" title="Minimize"></button>
+          <button class="win-ctrl-btn btn-max" title="Maximize"></button>
+          <button class="win-ctrl-btn btn-close" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="window-menubar">
+        <div class="menu-item"><span>F</span>ile</div>
+        <div class="menu-item"><span>V</span>iew</div>
+        <div class="menu-item"><span>D</span>ays</div>
+        <div class="menu-item"><span>H</span>alls</div>
+        <div class="menu-item"><span>H</span>elp</div>
+      </div>
+      <div class="window-body" style="padding: 4px;">
+        <div class="schedule-layout">
+          <!-- Left Calendar & Filters Sidebar -->
+          <div class="calendar-sidebar">
+            <div class="mini-cal-header" id="calMonthHeader">August 2026</div>
+            <div class="mini-cal-grid" id="miniCalGrid">
+              <div class="day-name">S</div>
+              <div class="day-name">M</div>
+              <div class="day-name">T</div>
+              <div class="day-name">W</div>
+              <div class="day-name">T</div>
+              <div class="day-name">F</div>
+              <div class="day-name">S</div>
+            </div>
+
+            <div class="cal-sidebar-section-title">
+              📅 Festival Days:
+            </div>
+            <div class="schedule-day-filters" id="scheduleDayFilters">
+              <button class="win98-button schedule-day-btn active" data-day="all">All Days (14 Events)</button>
+              <button class="win98-button schedule-day-btn" data-day="Aug 19">Aug 19 (Opening Day)</button>
+              <button class="win98-button schedule-day-btn" data-day="Aug 20">Aug 20 (Day 2: Shorts & Sci-Fi)</button>
+              <button class="win98-button schedule-day-btn" data-day="Aug 21">Aug 21 (Day 3: Finale & Gala)</button>
+            </div>
+
+            <div class="cal-sidebar-section-title">
+              🏛️ Venues & Halls:
+            </div>
+            <div class="schedule-venues-legend">
+              <div><span class="legend-dot" style="background: #b8860b;">■</span> Main Theater</div>
+              <div><span class="legend-dot" style="background: #000080;">■</span> Auditorium Hall A</div>
+              <div><span class="legend-dot" style="background: #008000;">■</span> Hall B (Student Hub)</div>
+              <div><span class="legend-dot" style="background: #800080;">■</span> Cinema Room 1 & 2</div>
+            </div>
+
+            <div class="schedule-readonly-notice win98-inset">
+              <span style="font-size: 14px;">🔒</span>
+              <div>
+                <strong>Master Timetable</strong>
+                <div style="font-size: 9px; color: #555;">Read-only. Synced with TFF Server.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Main Schedule Table View -->
+          <div class="tasks-main-view">
+            <!-- Filter Bar: Search, Hall Filter, Read-Only Badge -->
+            <div class="schedule-toolbar-bar win98-outset">
+              <div class="schedule-search-wrap win98-inset">
+                <span style="font-size: 11px;">🔍</span>
+                <input type="text" class="schedule-search-input" id="scheduleSearchInput"
+                  placeholder="Filter by film, hall, time, genre..." autocomplete="off" />
+                <button class="schedule-search-clear" id="scheduleSearchClear" title="Clear">✕</button>
+              </div>
+
+              <div class="schedule-hall-filter-wrap">
+                <label for="scheduleHallFilter" style="font-size: 10px; font-weight: bold;">Venue:</label>
+                <select class="win98-inset schedule-select" id="scheduleHallFilter">
+                  <option value="all">All Screening Halls (4 Venues)</option>
+                  <option value="Main Theater">Main Theater</option>
+                  <option value="Auditorium Hall A">Auditorium Hall A</option>
+                  <option value="Hall B">Hall B</option>
+                  <option value="Cinema Room">Cinema Rooms (1 & 2)</option>
+                </select>
+              </div>
+
+              <div class="schedule-sync-pill win98-inset">
+                <span class="sync-dot"></span>
+                <span>Live Synced</span>
+              </div>
+            </div>
+
+            <!-- Read-Only Screening Table -->
+            <div class="tasks-table-container">
+              <table class="tasks-table" id="tasksTable">
+                <thead>
+                  <tr>
+                    <th style="width: 65px;">Date</th>
+                    <th style="width: 50px;">Time</th>
+                    <th>Movie / Festival Screening Event</th>
+                    <th style="width: 140px;">Auditorium / Hall</th>
+                    <th style="width: 115px;">Format / Audio</th>
+                    <th style="width: 80px; text-align: center;">TFF Cinema</th>
+                  </tr>
+                </thead>
+                <tbody id="scheduleTableBody">
+                  <!-- Dynamically populated from synced TFF_MOVIES and festival events -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="window-statusbar">
+        <div class="status-panel" id="scheduleCountStatus">14 Screenings & Events Scheduled</div>
+        <div class="status-panel fixed-md" id="scheduleSyncStatus">🔒 Read-Only Synced</div>
+        <div class="status-panel fixed-sm">56k VCR</div>
+      </div>
+    </div>
+
+    <div class="win98-window" id="win-whitebook" style="top: 110px; left: 220px; width: 680px; height: 470px;">
+      <div class="window-titlebar">
+        <div class="titlebar-left">
+          <img class="titlebar-icon" src="assets/computer.png" alt="" />
+          <span class="titlebar-text">WordPad - Whitebook.doc</span>
+        </div>
+        <div class="titlebar-controls">
+          <button class="win-ctrl-btn btn-min" title="Minimize"></button>
+          <button class="win-ctrl-btn btn-max" title="Maximize"></button>
+          <button class="win-ctrl-btn btn-close" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="window-menubar">
+        <div class="menu-item"><span>F</span>ile</div>
+        <div class="menu-item"><span>E</span>dit</div>
+        <div class="menu-item"><span>V</span>iew</div>
+        <div class="menu-item"><span>I</span>nsert</div>
+        <div class="menu-item"><span>F</span>ormat</div>
+        <div class="menu-item"><span>H</span>elp</div>
+      </div>
+      <div class="window-toolbar">
+        <button class="toolbar-btn" id="btn-doc-save" title="Save Document">💾 Save</button>
+        <button class="toolbar-btn" id="btn-doc-print" title="Print Document">🖨 Print</button>
+        <div class="toolbar-divider"></div>
+        <button class="toolbar-btn" id="btn-doc-bold" style="font-weight:bold;">B</button>
+        <button class="toolbar-btn" id="btn-doc-italic" style="font-style:italic;">I</button>
+        <button class="toolbar-btn" id="btn-doc-underline" style="text-decoration:underline;">U</button>
+        <div class="toolbar-divider"></div>
+        <select style="font-family: var(--win-font); font-size: 11px; padding: 1px 4px;" id="fontSelector">
+          <option value="Times New Roman">Times New Roman</option>
+          <option value="Tahoma">Tahoma</option>
+          <option value="Courier New">Courier New</option>
+        </select>
+        <select style="font-family: var(--win-font); font-size: 11px; padding: 1px 4px;" id="fontSizeSelector">
+          <option value="12px">10 pt</option>
+          <option value="14px" selected>12 pt</option>
+          <option value="18px">14 pt</option>
+          <option value="22px">18 pt</option>
+        </select>
+      </div>
+      <div class="window-body" style="padding: 4px;">
+        <div class="wordpad-container">
+          <div class="wordpad-content-wrapper">
+            <div class="whitebook-toc">
+              <div class="toc-title">Table of Contents</div>
+              <div class="toc-item active" data-sec="sec-intro">1. Executive Summary</div>
+              <div class="toc-item" data-sec="sec-arch">2. Architecture</div>
+              <div class="toc-item" data-sec="sec-icons">3. Workstation Icons</div>
+              <div class="toc-item" data-sec="sec-transition">4. Maximize Transition</div>
+              <div class="toc-item" data-sec="sec-security">5. Desktop Lock & Errors</div>
+              <div class="toc-item" data-sec="sec-roadmap">6. Roadmap & Vision</div>
+            </div>
+
+            <div class="wordpad-sheet" id="docSheet" contenteditable="true" spellcheck="false">
+              <h2>Project Whitebook: The Retro 98 Workstation</h2>
+              <p><em>Document Revision 1.4 // Published August 2026</em></p>
+
+              <h3 id="sec-intro" style="color: var(--win-navy); margin-top: 12px; margin-bottom: 6px;">1. Executive
+                Summary</h3>
+              <p>
+                The <strong>Retro 98 Workstation</strong> brings together the timeless charm, tactile 3D beveled
+                aesthetic, and playful nostalgia of Microsoft Windows 98 Second Edition into a high-performance, modern
+                web application. Featuring the legendary rolling green hill landscape, four centered workstation PC
+                icons, and smooth hardware-accelerated window transitions, it delivers an immersive computing portal.
+              </p>
+
+              <h3 id="sec-arch" style="color: var(--win-navy); margin-top: 12px; margin-bottom: 6px;">2. Architecture &
+                Design Principles</h3>
+              <p>
+                Our user interface adheres strictly to classic Windows 98 Human Interface Guidelines (HIG):
+              </p>
+              <ul>
+                <li><strong>3D Outset and Inset Frames:</strong> Dual-border lighting simulating physical hardware
+                  buttons and sunken form controls.</li>
+                <li><strong>Gradients:</strong> Dynamic active/inactive titlebars utilizing genuine 16-bit navy-to-azure
+                  gradients.</li>
+                <li><strong>Sound Synthesis:</strong> Pure browser-native Web Audio API synthesizer reproducing iconic
+                  Windows chords and critical alerts without bloated audio downloads.</li>
+              </ul>
+
+              <h3 id="sec-icons" style="color: var(--win-navy); margin-top: 12px; margin-bottom: 6px;">3. The 4 Center
+                Workstation Icons</h3>
+              <p>
+                To provide instant clarity and purpose, four dedicated PC icons are anchored directly in the center of
+                the desktop canvas:
+              </p>
+              <ul>
+                <li><strong>About:</strong> System properties, specs breakdown, and interactive soundboard.</li>
+                <li><strong>Trailer:</strong> Multimedia player featuring real-time visualizer animations and selectable
+                  teasers.</li>
+                <li><strong>Schedule:</strong> Interactive timeline, calendar synchronization, and milestone task
+                  management.</li>
+                <li><strong>Whitebook:</strong> Comprehensive documentation, live typography formatting, and chapter
+                  navigation.</li>
+              </ul>
+
+              <h3 id="sec-transition" style="color: var(--win-navy); margin-top: 12px; margin-bottom: 6px;">4. Smooth
+                Maximize Transition</h3>
+              <p>
+                Windows can be freely dragged, minimized, or smoothly maximized to fill the entire screen above the
+                taskbar. Our CSS cubic-bezier transition provides silky 60fps animations while maintaining genuine retro
+                window geometry.
+              </p>
+
+              <h3 id="sec-security" style="color: var(--win-navy); margin-top: 12px; margin-bottom: 6px;">5. Desktop
+                Lockdown & Error Dialogs</h3>
+              <p>
+                Direct clicks on unauthorized desktop regions invoke the authentic Windows 98 Critical Stop dialog box.
+                Featuring classic assembly stack traces and expandable details, this provides both fun retro nostalgia
+                and clear visual guidance back to the 4 central workstation icons.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="window-statusbar">
+        <div class="status-panel" id="docWordCount">Words: 348 | Chars: 2,420</div>
+        <div class="status-panel fixed-md">Page 1 of 1</div>
+        <div class="status-panel fixed-sm">100%</div>
+      </div>
+    </div>
+
+    <div class="win98-window" id="win-trinitas" style="top: 60px; left: 80px; width: 720px; height: 500px;">
+      <div class="window-titlebar">
+        <div class="titlebar-left">
+          <img class="titlebar-icon" src="assets/help-book.png" alt="" />
+          <span class="titlebar-text">Microsoft Internet Explorer - SMA Trinitas Bandung</span>
+        </div>
+        <div class="titlebar-controls">
+          <button class="win-ctrl-btn btn-min" title="Minimize"></button>
+          <button class="win-ctrl-btn btn-max" title="Maximize"></button>
+          <button class="win-ctrl-btn btn-close" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="window-menubar">
+        <div class="menu-item"><span>F</span>ile</div>
+        <div class="menu-item"><span>E</span>dit</div>
+        <div class="menu-item"><span>V</span>iew</div>
+        <div class="menu-item"><span>G</span>o</div>
+        <div class="menu-item"><span>F</span>avorites</div>
+        <div class="menu-item"><span>H</span>elp</div>
+      </div>
+      <div class="window-toolbar" style="gap: 6px; padding: 3px 6px;">
+        <div style="display: flex; gap: 4px; align-items: center;">
+          <button class="win98-button" id="btn-ie-back" title="Back" style="min-height: 20px; padding: 1px 6px;">⮜
+            Back</button>
+          <button class="win98-button" id="btn-ie-forward" title="Forward" style="min-height: 20px; padding: 1px 6px;">⮞
+            Forward</button>
+          <button class="win98-button" id="btn-ie-reload" title="Refresh" style="min-height: 20px; padding: 1px 6px;">⟳
+            Refresh</button>
+          <button class="win98-button" id="btn-ie-home" title="Home" style="min-height: 20px; padding: 1px 6px;">🏠
+            Home</button>
+        </div>
+        <div class="toolbar-divider"></div>
+        <div style="display: flex; flex: 1; align-items: center; gap: 4px;">
+          <span style="font-size: 11px;"><u>A</u>ddress:</span>
+          <input type="text" class="win98-inset" id="ieAddressInput" value="https://www.smatrinitas.sch.id/" readonly
+            style="flex: 1; height: 21px; padding: 2px 6px; font-family: var(--win-font); font-size: 11px; outline: none;">
+          <a href="https://www.smatrinitas.sch.id/" target="_blank" rel="noopener noreferrer"
+            class="win98-button primary"
+            style="text-decoration: none; min-height: 21px; padding: 2px 8px; font-size: 11px;">
+            Open ↗
+          </a>
+        </div>
+      </div>
+      <div class="window-body" style="padding: 0; background: #ffffff;">
+        <div class="browser-viewport"
+          style="display: flex; flex-direction: column; width: 100%; height: 100%; position: relative;">
+          <div
+            style="background: #ffffe1; border-bottom: 1px solid #d4d0c8; padding: 4px 8px; font-size: 11px; display: flex; align-items: center; justify-content: space-between;">
+            <span>🌐 Official Portal: <strong>https://www.smatrinitas.sch.id/</strong></span>
+            <a href="https://www.smatrinitas.sch.id/" target="_blank" rel="noopener noreferrer"
+              style="color: var(--win-navy); font-weight: bold; font-size: 11px;">Open in New Tab ↗</a>
+          </div>
+          <iframe id="trinitasIframe" src="https://www.smatrinitas.sch.id/"
+            style="width: 100%; flex: 1; border: none; background: #fff;"
+            sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+            title="SMA Trinitas Bandung Website"></iframe>
+        </div>
+      </div>
+      <div class="window-statusbar">
+        <div class="status-panel">Done - https://www.smatrinitas.sch.id/</div>
+        <div class="status-panel fixed-md">Internet Zone</div>
+        <div class="status-panel fixed-sm">🔒 SSL</div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer id="taskbar">
+    <div class="taskbar-left">
+      <button class="win98-button start-btn" id="startBtn" aria-expanded="false" aria-haspopup="true">
+        <svg class="start-logo" viewBox="0 0 24 24">
+          <use href="#icon-winlogo" />
+        </svg>
+        <span>Start</span>
+      </button>
+
+      <div class="taskbar-divider"></div>
+
+      <div class="taskbar-tasks-container" id="taskbarTasks">
+      </div>
+    </div>
+
+    <div class="taskbar-right">
+      <div class="system-tray">
+        <span class="tray-icon" id="traySoundToggle" title="Sound Output (Click to mute/unmute)">
+          <svg viewBox="0 0 16 16" style="width: 14px; height: 14px;">
+            <use href="#icon-speaker" />
+          </svg>
+        </span>
+        <span class="tray-icon" id="trayCrtToggle" title="Toggle CRT Screen Scanlines"
+          style="font-size: 11px; cursor: pointer;">📺</span>
+        <span class="tray-icon" id="trayErrorClear" title="Clear Error Boxes"
+          style="font-size: 11px; cursor: pointer;">🧹</span>
+        <span id="systemClock" style="font-size: 11px; font-weight: normal; margin-left: 2px;">12:00 PM</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="start-menu" id="startMenu">
+    <div class="start-menu-sidebar">
+      <div class="start-menu-banner-text"><span>Windows</span>98</div>
+    </div>
+    <div class="start-menu-items">
+      <div class="start-menu-item" data-action="open-about">
+        <img src="assets/computer.png" alt="" />
+        <span><u>A</u>bout Workstation</span>
+      </div>
+      <div class="start-menu-item" data-action="open-trailer">
+        <img src="assets/tff-logo.png" alt="" onerror="this.src='assets/computer.png'" />
+        <span><u>T</u>FF Cinema (Movies)</span>
+      </div>
+      <div class="start-menu-item" data-action="open-schedule">
+        <img src="assets/schedule.png" alt="" />
+        <span><u>S</u>chedule & Screening Times</span>
+      </div>
+      <div class="start-menu-item" data-action="open-whitebook">
+        <img src="assets/computer.png" alt="" />
+        <span><u>W</u>hitebook Document</span>
+      </div>
+      <div class="start-menu-item" data-action="open-trinitas">
+        <img src="assets/help-book.png" alt="" />
+        <span><u>T</u>rinitas Web</span>
+      </div>
+      <div class="start-menu-separator"></div>
+      <div class="start-menu-item" data-action="toggle-crt">
+        <span>📺</span>
+        <span>Toggle CRT Scanlines</span>
+      </div>
+      <div class="start-menu-item" data-action="cascade-errors">
+        <span>⚠️</span>
+        <span>Test Error Dialog</span>
+      </div>
+      <div class="start-menu-separator"></div>
+      <div class="start-menu-item" data-action="shutdown">
+        <span>🛑</span>
+        <span><u>S</u>hut Down...</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
